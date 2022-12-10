@@ -1,4 +1,5 @@
-|sr.no.|name|address|
-|------|----|-------|
-|1.|Swarali|belgavi|
-|# happy|you|
+|S.NO|NAME|ADDRESS|HOBBIES|BRANCH|PHOTO|
+|----|----|-------|-------|------|-----|
+|1.|Swarali Desai|Belgavi|Playing musical instruments|Biomedical|<img src = "https://user-images.githubusercontent.com/120098209/206865147-2c86c841-d917-40f7-bbb4-1490dc29dcb0.jpg" width="150">|
+|2.|Esha Yalagi|Belgavi|Painting,palying badminton,photography|CS|
+|3.|Sayed Abusufiyan Inamdar|Belgavi|
